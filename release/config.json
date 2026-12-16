@@ -22,57 +22,57 @@
         {
           "type": "toml",
           "path": "uv.lock",
-          "jsonpath": "$.package[?(@.name===\"goatbeat\")].version"
+          "jsonpath": "$.package[?(@.name.value=='goatbeat')].version"
         },
         {
           "type": "toml",
           "path": "uv.lock",
-          "jsonpath": "$.package[?(@.name===\"goatbeat-core\")].version"
+          "jsonpath": "$.package[?(@.name.value=='goatbeat-core')].version"
         },
         {
           "type": "toml",
           "path": "uv.lock",
-          "jsonpath": "$.package[?(@.name===\"goatbeat-postgres\")].version"
+          "jsonpath": "$.package[?(@.name.value=='goatbeat-postgres')].version"
         },
         {
           "type": "toml",
           "path": "uv.lock",
-          "jsonpath": "$.package[?(@.name===\"goatbeat-django\")].version"
+          "jsonpath": "$.package[?(@.name.value=='goatbeat-django')].version"
         },
         {
           "type": "toml",
           "path": "uv.lock",
-          "jsonpath": "$.package[?(@.name===\"goatbeat-celery\")].version"
+          "jsonpath": "$.package[?(@.name.value=='goatbeat-celery')].version"
         },
         {
           "type": "toml",
           "path": "uv.lock",
-          "jsonpath": "$.package[?(@.name===\"goatbeat-dramatiq\")].version"
+          "jsonpath": "$.package[?(@.name.value=='goatbeat-dramatiq')].version"
         },
         {
           "type": "toml",
           "path": "uv.lock",
-          "jsonpath": "$.package[?(@.name===\"goatbeat-rq\")].version"
+          "jsonpath": "$.package[?(@.name.value=='goatbeat-rq')].version"
         },
         {
           "type": "toml",
           "path": "uv.lock",
-          "jsonpath": "$.package[?(@.name===\"goatbeat-prometheus\")].version"
+          "jsonpath": "$.package[?(@.name.value=='goatbeat-prometheus')].version"
         },
         {
           "type": "toml",
           "path": "uv.lock",
-          "jsonpath": "$.package[?(@.name===\"goatbeat-otel\")].version"
+          "jsonpath": "$.package[?(@.name.value=='goatbeat-otel')].version"
         },
         {
           "type": "toml",
           "path": "uv.lock",
-          "jsonpath": "$.package[?(@.name===\"goatbeat-cli\")].version"
+          "jsonpath": "$.package[?(@.name.value=='goatbeat-cli')].version"
         },
         {
           "type": "toml",
           "path": "uv.lock",
-          "jsonpath": "$.package[?(@.name===\"goatbeat-workspace\")].version"
+          "jsonpath": "$.package[?(@.name.value=='goatbeat-workspace')].version"
         }
       ]
     }
