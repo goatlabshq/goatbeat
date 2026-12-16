@@ -138,7 +138,7 @@ def test_matches_croniter_on_wall_clock_time(text: str, start: datetime) -> None
     reference = croniter(text, start)
     current = start
     for _ in range(3):
-        expected = reference.get_next(datetime)
+        expected = reference.get_next(datetime)  # pyright: ignore[reportUnknownMemberType]
         current = expression.next_wall_time(current)
         assert current == expected
         assert current - start < timedelta(days=366 * 9)
