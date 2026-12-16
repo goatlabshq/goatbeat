@@ -1,3 +1,3 @@
 # goatbeat-dramatiq
 
-Dramatiq submitter for Goatbeat. Part of [Goatbeat](https://github.com/goatlabshq/goatbeat).
+Dramatiq submitter for Goatbeat. Part of [Goatbeat](https://github.com/karakosystems/goatbeat).

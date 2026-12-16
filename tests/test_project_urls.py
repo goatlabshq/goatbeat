@@ -6,8 +6,8 @@ from typing import Final
 import pytest
 
 ROOT: Final = Path(__file__).parent.parent
-REPOSITORY: Final = "https://github.com/goatlabshq/goatbeat"
-DOCUMENTATION: Final = "https://goatlabshq.github.io/goatbeat/"
+REPOSITORY: Final = "https://github.com/karakosystems/goatbeat"
+DOCUMENTATION: Final = "https://karakosystems.github.io/goatbeat/"
 PACKAGES: Final = sorted((ROOT / "packages").glob("*/pyproject.toml"))
 
 
