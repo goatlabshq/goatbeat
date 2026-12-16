@@ -1,3 +1,3 @@
 # goatbeat-cli
 
-The `goatbeat` command line: run the scheduler, inspect status and manage schedules. Part of [Goatbeat](https://github.com/goatlabshq/goatbeat).
+The `goatbeat` command line: run the scheduler, inspect status and manage schedules. Part of [Goatbeat](https://github.com/karakosystems/goatbeat).
