@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/karakosystems/goatbeat/compare/v0.2.0...v0.2.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* point project links to karakosystems ([#9](https://github.com/karakosystems/goatbeat/issues/9)) ([69124ce](https://github.com/karakosystems/goatbeat/commit/69124ce4e3d04d2eb8dff928bd23cf17c4d13660))
+
 ## [0.2.0](https://github.com/goatlabshq/goatbeat/compare/v0.1.0...v0.2.0) (2026-10-23)
 
 
