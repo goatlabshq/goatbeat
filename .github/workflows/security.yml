@@ -19,12 +19,12 @@ jobs:
     name: Semgrep
     runs-on: ubuntu-latest
     env:
-      SEMGREP_VERSION: "1.181.0"
+      SEMGREP_VERSION: "1.188.0"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
       - run: uvx "semgrep==${SEMGREP_VERSION}" scan --config p/default --config p/python --error --metrics off --exclude-rule python.sqlalchemy.security.sqlalchemy-execute-raw-query.sqlalchemy-execute-raw-query
 
   gitleaks:
@@ -50,8 +50,8 @@ jobs:
     name: OSV-Scanner
     runs-on: ubuntu-latest
     env:
-      OSV_SCANNER_VERSION: "2.7.0"
-      OSV_SCANNER_SHA256: 160c6253e2922e9e0a6a9771c5c4c40a4b3c6090b34a3cdd5e80c96cc2e4218b
+      OSV_SCANNER_VERSION: "2.7.1"
+      OSV_SCANNER_SHA256: fb7dab19a8bd9bbe5c3189f09d4b7ee1820c9553a23bac202648a56efd2f6ee8
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -67,10 +67,10 @@ jobs:
     name: zizmor
     runs-on: ubuntu-latest
     env:
-      ZIZMOR_VERSION: "1.31.0"
+      ZIZMOR_VERSION: "1.33.1"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
       - run: uvx "zizmor==${ZIZMOR_VERSION}" --offline .github/workflows
